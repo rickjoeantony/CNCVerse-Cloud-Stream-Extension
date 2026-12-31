@@ -1,0 +1,1041 @@
+[
+    {
+        "iconUrl": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/master/AK47SportsProvider/icon.png",
+        "fileHash": "sha256-50a45aa0d5042e9100888c38c2e028904b517e2cdbfa889497d286701026cd4f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 98345,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 4,
+        "internalName": "AK47SportsProvider",
+        "description": "Watch Live TV channels & sports via AK47Sports",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/AK47SportsProvider.cs3",
+        "name": "AK47SportsProvider"
+    },
+    {
+        "iconUrl": "https://anikototv.to/AnikotoTheme/assets/images/favicon.png",
+        "fileHash": "sha256-e0ea537b033ed2c5951a205fa064bac5b8526ace7c37e742413a090a0bc7cfac",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 44576,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Anime",
+            "TvSeries"
+        ],
+        "version": 12,
+        "internalName": "AniKoto",
+        "description": "Anime Provider",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/AniKoto.cs3",
+        "name": "AniKoto"
+    },
+    {
+        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://animesuge.cz&size=64",
+        "fileHash": "sha256-08b79a567e1b6aca0fbc844aceab675fb148a5860c6a6158cfe0cba8b06efb1f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 40866,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "version": 12,
+        "internalName": "AnimeSuge",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/AnimeSuge.cs3",
+        "name": "AnimeSuge"
+    },
+    {
+        "iconUrl": "https://play-lh.googleusercontent.com/G9s84Cm1TDnKDX2P8nipS_s60cuCnYtjBRRLespF8nivjXmbV9tF1fY37clZhXMLaA",
+        "fileHash": "sha256-66ca056db87407a65363bfe285d092b0b01dbdfd830791541e12ad94a0ad5940",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 82097,
+        "status": 3,
+        "language": "en",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Anime",
+            "Movies",
+            "TvSeries",
+            "Documentary"
+        ],
+        "version": 38,
+        "internalName": "BilibiliProvider",
+        "description": "Bilibili TV - International streaming platform for anime, movies, and variety shows (bilibili.tv)",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/BilibiliProvider.cs3",
+        "name": "BilibiliProvider"
+    },
+    {
+        "iconUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/CastleTvProvider/icon.png",
+        "fileHash": "sha256-236da218012bbeee8e37faffe1243119a81389f63f6a184bcccda202493879c5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 66051,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "CNCVerse"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 48,
+        "internalName": "CastleTvProvider",
+        "description": "Castle TV Movies and Series Provider",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/CastleTvProvider.cs3",
+        "name": "CastleTvProvider"
+    },
+    {
+        "iconUrl": "https://cinedoze.tv/wp-content/uploads/2024/05/CineDoze.Com-Logo.png",
+        "fileHash": "sha256-1f6f20ecd44aa8cd041934bd4d535c24bff3b6e1c9620889c5fe338142703831",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 87021,
+        "status": 1,
+        "language": "bn",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "CineDozeProvider",
+        "description": "Bangla, Hindi dubbed, dual audio movies and web series from CineDoze",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/CineDozeProvider.cs3",
+        "name": "CineDozeProvider"
+    },
+    {
+        "iconUrl": "https://modapk.world/wp-content/uploads/2025/11/Et-90x90.png",
+        "fileHash": "sha256-692c9829590b437d63c860e94bb2f2cf22b4345e1a960e37e927ef8864d02b91",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 37859,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "CNCVerse"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 37,
+        "internalName": "CineTvProvider",
+        "description": "Clone of Cinema, Memesapp , FilmTV etc",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/CineTvProvider.cs3",
+        "name": "CineTvProvider"
+    },
+    {
+        "iconUrl": "https://cinevood.garden/cinevood-logo.webp",
+        "fileHash": "sha256-a8c2aecacfbd859139fcda67243cf23844e4dcf18a38891ffc722f6df3e9602c",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 103988,
+        "status": 1,
+        "language": "hi",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 10,
+        "internalName": "CineVoodProvider",
+        "description": "Bollywood, Hollywood, Hindi dubbed and South movies & series from CineVood",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/CineVoodProvider.cs3",
+        "name": "CineVoodProvider"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/master/ClownIPTVProvider/icon.png",
+        "fileHash": "sha256-380965f8e4ff13811289972570f0df2c86743b76fece906f80205ce15e7f5144",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 20520,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 2,
+        "internalName": "ClownIPTVProvider",
+        "description": "Clown IPTV - 28k+ live TV channels from around the world (HLS)",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/ClownIPTVProvider.cs3",
+        "name": "ClownIPTVProvider"
+    },
+    {
+        "iconUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/CNC%20Verse/icon.png",
+        "fileHash": "sha256-42021a39baffe5ec218b38a4f21bcd013b6c5a1caa2a237c107e1c2118127819",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 86953,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 118,
+        "internalName": "CNC Verse",
+        "description": "Netflix, PrimeVideo, Disney+ Hotstar Contents in Multiple Languages",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/CNC Verse.cs3",
+        "name": "CNC Verse"
+    },
+    {
+        "iconUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/CNC%20Verse%20Mobile/logo.jpeg",
+        "fileHash": "sha256-32934739b3dd0bd47c76f15e0428321297e00264b93e8838f0a222d002319fc4",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 90627,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 16,
+        "internalName": "CNC Verse Mobile",
+        "description": "Netflix, PrimeVideo, Disney+ Hotstar Contents in Multiple Languages (Mobile)",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/CNC Verse Mobile.cs3",
+        "name": "CNC Verse Mobile"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/master/CrexiFyProvider/icon.png",
+        "fileHash": "sha256-fc9a73e18e23ec8cd98f8500bf840fbadb82e30e60dfc8b87ec4dc1caea67f04",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 100566,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 3,
+        "internalName": "CrexiFyProvider",
+        "description": "Watch Live TV channels & sports via CrexiFy TV",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/CrexiFyProvider.cs3",
+        "name": "CrexiFyProvider"
+    },
+    {
+        "iconUrl": "https://cricfy.pro/wp-content/uploads/2024/11/cropped-cricfytv-2.png",
+        "fileHash": "sha256-ae3bbaa3d3922fe5e4a15dd36ec5de83ce775468c60b1769b1861a0a5a7b2aef",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 96430,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 78,
+        "internalName": "CricifyProvider",
+        "description": "Watch Live sports and TV channels",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/CricifyProvider.cs3",
+        "name": "CricifyProvider"
+    },
+    {
+        "iconUrl": "https://thedaddy.pk/assets/logos/favicon-32x32.png",
+        "fileHash": "sha256-22412d0cf0fa14344b49c1e082edb7235730ca16e5e72285c82af557695cbd05",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 52342,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 8,
+        "internalName": "DaddyLiveProvider",
+        "description": "Live sports schedule and 900+ 24/7 channels from DaddyLive (thedaddy.pk)",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/DaddyLiveProvider.cs3",
+        "name": "DaddyLiveProvider"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=desi-serials.to&sz=%size%",
+        "fileHash": "sha256-2ed997a5976a47f8d10897304bee1c34c4117fce863a96c3460209398eb0dd2d",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 36736,
+        "status": 1,
+        "language": "hi",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 35,
+        "internalName": "DesiSerialsProvider",
+        "description": "Desi Serials Tv Shows Provider",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/DesiSerialsProvider.cs3",
+        "name": "DesiSerialsProvider"
+    },
+    {
+        "iconUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/DoFlixProvider/icon.png",
+        "fileHash": "sha256-42d479bf0650d5103530b721166bbcc79fc183cedb828e2f2f7314f52bdb2e4f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 63167,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 39,
+        "internalName": "DoFlixProvider",
+        "description": "DoFlix Provider for Movies and TV Series",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/DoFlixProvider.cs3",
+        "name": "DoFlixProvider"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/master/EasyPlayProvider/icon.png",
+        "fileHash": "sha256-d88bf99739e0c90bac5a1fca2108d7ed64ecbac984598ecde2f3ff6654cc3535",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 53433,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 12,
+        "internalName": "EasyPlayProvider",
+        "description": "EasyPlay IPTV Live TV channels (auto-leased Xtream playlist, no login)",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/EasyPlayProvider.cs3",
+        "name": "EasyPlayProvider"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/master/EinthusanProvider/icon.png",
+        "fileHash": "sha256-4186f7a8ca5198d1b675fc0015984e2e933ac4dacc12512485d65f0be07ed219",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 17316,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 39,
+        "internalName": "EinthusanProvider",
+        "description": "Indian Multi-language HD Provider",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/EinthusanProvider.cs3",
+        "name": "EinthusanProvider"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/master/GeeSportsProvider/icon.png",
+        "fileHash": "sha256-ed15f6618d6b96ae53e4ea503ab36734115e6ac6c56b76dc9ce4a5ec31471578",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 98198,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 3,
+        "internalName": "GeeSportsProvider",
+        "description": "Watch Live TV channels & sports via GeeSports",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/GeeSportsProvider.cs3",
+        "name": "GeeSportsProvider"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=goldenaudiobook.com/&sz=%size%",
+        "fileHash": "sha256-5c6fb6232c01d7d336dc0c181bd092a20e9408336a6923c2ea90ed3c6f59e338",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 15199,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Others"
+        ],
+        "version": 36,
+        "internalName": "GoldenAudiobook",
+        "description": "Audiobooks - Use Picture in Picture or VLC as external player",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/GoldenAudiobook.cs3",
+        "name": "GoldenAudiobook"
+    },
+    {
+        "iconUrl": "https://images.dwncdn.net/images/t_app-icon-l/p/b0c9663c-0d61-4941-b12f-91c58c06189f/1137087733/hdo-box-logo",
+        "fileHash": "sha256-57f645d1dd8976f0343672eca4a51d96ae96f8d9d765accc5675a6a1439ed919",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 25492,
+        "status": 0,
+        "language": "en",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Movies",
+            "TvSeries"
+        ],
+        "version": 37,
+        "internalName": "HDOProvider",
+        "description": "HDO provider",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/HDOProvider.cs3",
+        "name": "HDOProvider"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=rezka.ag&sz=%size%",
+        "fileHash": "sha256-b2ad2574796da5ed8d8f5aedcea5e9ff34f46275e2744e34edb586618f7b33df",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 45110,
+        "status": 1,
+        "language": "ru",
+        "authors": [
+            "Hexated, rickjoeantony"
+        ],
+        "tvTypes": [
+            "AsianDrama",
+            "Anime",
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 39,
+        "internalName": "HDrezkaProvider",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/HDrezkaProvider.cs3",
+        "name": "HDrezkaProvider"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/master/JioTVPlusProvider/icon.png",
+        "fileHash": "sha256-4256e09045fe866802e6dc24de1641906d8a73c468c45086c1baa5b8746bc27a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 36189,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 2,
+        "internalName": "JioTVPlusProvider",
+        "description": "Jio TV+ premium live channels (Sun bouquet, sports & more)",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/JioTVPlusProvider.cs3",
+        "name": "JioTVPlusProvider"
+    },
+    {
+        "iconUrl": "https://librivox.org/wp-content/themes/librivox/images/librivox-logo.png",
+        "fileHash": "sha256-7fc672b023212516fffe458de450af314a97dd9e8dd973dfb68c89ce30a1529f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 12692,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Audiobook"
+        ],
+        "version": 36,
+        "internalName": "LibriVoxAudiobook",
+        "description": "LibriVox Audiobooks",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/LibriVoxAudiobook.cs3",
+        "name": "LibriVoxAudiobook"
+    },
+    {
+        "iconUrl": "https://www.livxow.site/logo.jpg",
+        "fileHash": "sha256-a00f636cd1f4722b74e83dd531f171228d5be855227458030661884ab273bd4a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 106438,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 27,
+        "internalName": "LivXowProvider",
+        "description": "Watch Live Sports and TV Channels via LivXow",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/LivXowProvider.cs3",
+        "name": "LivXowProvider"
+    },
+    {
+        "iconUrl": "https://play-lh.googleusercontent.com/V4t4JeQV2Cu9u72hKuqOW5c0IfwcZuuVS1d9PF2uJsW3rlIq-aOMTrT5bABVGaAFTcM=w480-h960-rw",
+        "fileHash": "sha256-738d679b3004cb6d869e07cef95ede6b905660ff285d55253843332c93998452",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 44988,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 22,
+        "internalName": "M3UPlaylistPlayerProvider",
+        "description": "Add your own m3u playlists",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/M3UPlaylistPlayerProvider.cs3",
+        "name": "M3UPlaylistPlayerProvider"
+    },
+    {
+        "iconUrl": "https://mlsbd.co/wp-content/uploads/2020/08/MLSBD-Logo.png",
+        "fileHash": "sha256-d415d669177d6448aa3c8989d28c295a4dfafae35f2a5f5541ea4006f81bfbf7",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 98180,
+        "status": 1,
+        "language": "bn",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "AnimeMovie",
+            "AsianDrama"
+        ],
+        "version": 37,
+        "internalName": "MLSBDProvider",
+        "description": "The largest movie link store in Bangladesh",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/MLSBDProvider.cs3",
+        "name": "MLSBDProvider"
+    },
+    {
+        "iconUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/MovieBoxProvider/icon.png",
+        "fileHash": "sha256-6eb98f3bbafa3f014b185e4db75d97b78e1fe06a40171935facbc16044f74dec",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 71797,
+        "status": 1,
+        "language": "hi",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 58,
+        "internalName": "MovieBoxProvider",
+        "description": "Multi Language Movies and Series Provider",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/MovieBoxProvider.cs3",
+        "name": "MovieBoxProvider"
+    },
+    {
+        "iconUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/MovieBoxProviderIN/icon.png",
+        "fileHash": "sha256-4fe4a3e6282afc56013bd53b9053b06892459f4508801641f2b7e1ba09127c15",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 69512,
+        "status": 1,
+        "language": "hi",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 60,
+        "internalName": "MovieBoxProviderIN",
+        "description": "Multi Language Movies and Series Provider (Local homepage based on region)",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/MovieBoxProviderIN.cs3",
+        "name": "MovieBoxProviderIN"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/master/MovieLinkBDProvider/icon.webp",
+        "fileHash": "sha256-c166412e85fe2d9c6365bcdb3000835a9f81d23831ea44de709fba7e79a71ec5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 43944,
+        "status": 1,
+        "language": "bn",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "AnimeMovie",
+            "AsianDrama"
+        ],
+        "version": 30,
+        "internalName": "MovieLinkBDProvider",
+        "description": "MovieLinkBD - Largest Movie Download Site in Bangladesh",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/MovieLinkBDProvider.cs3",
+        "name": "MovieLinkBDProvider"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/master/MoviePlusProvider/icon.png",
+        "fileHash": "sha256-a7517f0ebb2c2bec9359f96f606e1234fe670d88ca64902d85cdd4fddaf1399d",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 66554,
+        "status": 1,
+        "language": "mx",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 6,
+        "internalName": "MoviePlusProvider",
+        "description": "Movie! Plus \u2014 Spanish/Latino movies & series (TMDB metadata, Yandex.Disk sources, no login)",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/MoviePlusProvider.cs3",
+        "name": "MoviePlusProvider"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/master/MoviezwapProvider/icon.png",
+        "fileHash": "sha256-f5101ad1977c0b004535d72f4700682f836eacf110ff6d96f7b6d306b82e108f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 18038,
+        "status": 1,
+        "language": "te",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 34,
+        "internalName": "MoviezwapProvider",
+        "description": "Telugu Movies Provider - Moviezwap",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/MoviezwapProvider.cs3",
+        "name": "MoviezwapProvider"
+    },
+    {
+        "iconUrl": "https://ntv.st/assets/img/icons/favicon-96x96.png",
+        "fileHash": "sha256-ff0f1d6bf0b5946ab4020620fcf55907bb2b7c10319b2cfda979805b0e055733",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 59801,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 6,
+        "internalName": "NTVProvider",
+        "description": "Live sports from NTV (ntv.st): four servers of live matches and channels",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/NTVProvider.cs3",
+        "name": "NTVProvider"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/refs/heads/master/PikashowProvider/logo.png",
+        "fileHash": "sha256-754822022a32b301cccedc1bffd76f321633fbf4d774aeb0b1d53768a77c3a57",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 63370,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 34,
+        "internalName": "PikashowProvider",
+        "description": "Stream movies and series from Pikashow",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/PikashowProvider.cs3",
+        "name": "PikashowProvider"
+    },
+    {
+        "iconUrl": "https://www.playfy.site/logo.jpg",
+        "fileHash": "sha256-6fdf88137e9a38f4ef7be3ba264b9d804dc5242c9368af94389647b6e973befd",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 87131,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 21,
+        "internalName": "PlayFyProvider",
+        "description": "Watch Live IPTV Channels and Live Events via PlayFy",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/PlayFyProvider.cs3",
+        "name": "PlayFyProvider"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=playztv.top&sz=%size%",
+        "fileHash": "sha256-68ddaa3e22c4fd0d390022f36a87574a7739b6d847025414505d0df8fb8a8249",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 100214,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 53,
+        "internalName": "PlayZTVProvider",
+        "description": "Watch Live TV channels & sports via PlayZTV",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/PlayZTVProvider.cs3",
+        "name": "PlayZTVProvider"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=ppv.st&sz=128",
+        "fileHash": "sha256-a66aa436b9f966b30033d873179a804664abda8e11ca71737e3af397d3f3bdba",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 40137,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 4,
+        "internalName": "PPVProvider",
+        "description": "Live sports events and 24/7 sports channels from PPV (ppv.st)",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/PPVProvider.cs3",
+        "name": "PPVProvider"
+    },
+    {
+        "iconUrl": "https://cdn.mytuner.mobi/static/ctr/icons/App_192x192/in.png",
+        "fileHash": "sha256-9828d54657b4f89a57a3dd7f0c47e254efaea3cdb074984c5491a0fd9d8ee3ad",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 13587,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 35,
+        "internalName": "RadioIndiaProvider",
+        "description": "Radio India Provider",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/RadioIndiaProvider.cs3",
+        "name": "RadioIndiaProvider"
+    },
+    {
+        "iconUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Rtally/icon.png",
+        "fileHash": "sha256-19454526d27a3ded0a256d841f1b320352cb41a5f1b3688b4e9a22e057043a61",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 88051,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Redowan, rickjoeantony"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "AnimeMovie",
+            "AsianDrama"
+        ],
+        "version": 54,
+        "internalName": "Rtally",
+        "description": "Movie and TV Series provider",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/Rtally.cs3",
+        "name": "Rtally"
+    },
+    {
+        "iconUrl": "https://appteka.store/get/a20p17EuCKFD08AaFsfH3JSJ6OU30ccp18WrKaNDze4LqOsDArhKj13-f-SjAayiWJH6P6pv9AlzhcfzEXlmRokU-I4=/726bbb91e36da425f55efce72cccb3a82df1d265.png",
+        "fileHash": "sha256-0b195ce68b9b317c82c08cb1fca86345c99e6e655561aab5335cc6bd5171ee13",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 104700,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 65,
+        "internalName": "SKTechProvider",
+        "description": "Watch Live sports and TV channels via SK Tech",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/SKTechProvider.cs3",
+        "name": "SKTechProvider"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/master/SonyLIVProvider/icon.png",
+        "fileHash": "sha256-1d5eecb8768fcd740c80d1a28ac338a750393973d3bdbafd911f1f31c3695f42",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 33297,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "SonyLIVProvider",
+        "description": "SonyLIV movies & shows via jio",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/SonyLIVProvider.cs3",
+        "name": "SonyLIVProvider"
+    },
+    {
+        "iconUrl": "https://sportzxlive.com/wp-content/uploads/2026/04/cropped-logo-1-2048x1611-1-1024x806.png",
+        "fileHash": "sha256-7ca5cd691714cf0de0c21d1fca6aca8135fc4453ea09171111565f26bd2ee15c",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 104812,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 36,
+        "internalName": "SportzxProvider",
+        "description": "Watch Live Sports Events via SportzX",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/SportzxProvider.cs3",
+        "name": "SportzxProvider"
+    },
+    {
+        "iconUrl": "https://play-lh.googleusercontent.com/7geBQBtW_yN70BU81Oi2SoZvYsj5VoYrI4FmUNdqWQlchtExJb7XE_1BQysGzgJ6mBU",
+        "fileHash": "sha256-46bead884bedb96b6c3146978d2cfed1b2f2b63f311c26a62d516512201e40de",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 43249,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "version": 36,
+        "internalName": "StreamFlixProvider",
+        "description": "StreamFlix Multi Language Movies and Series Provider",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/StreamFlixProvider.cs3",
+        "name": "StreamFlixProvider"
+    },
+    {
+        "iconUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/CNC%20Verse/icon.png",
+        "fileHash": "sha256-789f3fd3f17f96f3664a3c2f184d28275032fe683c30c081120246393f7cc0bb",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 6060,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Settings"
+        ],
+        "version": 18,
+        "internalName": "SubscriptionManager",
+        "description": "About this ad-free build (offline, no licence checks)",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/SubscriptionManager.cs3",
+        "name": "SubscriptionManager"
+    },
+    {
+        "iconUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/TamilDhoolProvider/icon.png",
+        "fileHash": "sha256-2900b0d0f18ed7e97ae8cc2f27a4bbf1a708b27188293010c3f2cbcccc86158b",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 30647,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 42,
+        "internalName": "TamilDhoolProvider",
+        "description": "Tamil Tv Serial/Shows Provider",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/TamilDhoolProvider.cs3",
+        "name": "TamilDhoolProvider"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=tamilian.io&sz=%size%",
+        "fileHash": "sha256-88c98e8a2585706914ab6d6b54c0369971852fb03adfc8ad188d7b2afb58b81e",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 15685,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Movies"
+        ],
+        "version": 34,
+        "internalName": "Tamilian",
+        "description": "Movies (Tamil)",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/Tamilian.cs3",
+        "name": "Tamilian"
+    },
+    {
+        "iconUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/TamilUltraProvider/icon.png",
+        "fileHash": "sha256-d3f5da62dc653033a7b54d6c05c6d5e51af9dcb615882d709e2e646abff9ab65",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 12796,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 42,
+        "internalName": "TamilUltraProvider",
+        "description": "Indian Live TV Provider",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/TamilUltraProvider.cs3",
+        "name": "TamilUltraProvider"
+    },
+    {
+        "iconUrl": "https://github.com/SaurabhKaperwan/CSX/raw/refs/heads/master/VegaMovies/icon.jpg",
+        "fileHash": "sha256-951d96601ce171069b3f1c04f0ed4f0c00a3c49f24cb24a1463da1008cfedb07",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 41907,
+        "status": 1,
+        "language": "hi",
+        "authors": [
+            "megix",
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie",
+            "AsianDrama",
+            "Anime"
+        ],
+        "version": 4,
+        "internalName": "VegaMoviesProvider",
+        "description": "VegaMovies and Rogmovies: Bollywood, Hollywood, dubbed movies, series, anime and K-dramas",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/VegaMoviesProvider.cs3",
+        "name": "VegaMoviesProvider"
+    },
+    {
+        "iconUrl": "https://editorialge.com/wp-content/uploads/2023/07/Watch32..jpg",
+        "fileHash": "sha256-239817efd907a184262d4d6f1bdae849cbcd4f9bd0855532aa3acaafa1bd66a9",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 28472,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 37,
+        "internalName": "Watch32",
+        "description": "Watch32 is a Free Movies streaming site with over 10000 movies and TV-Series.",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/Watch32.cs3",
+        "name": "Watch32"
+    },
+    {
+        "iconUrl": "https://play-lh.googleusercontent.com/zVq_wAus2snoO-ggyI6IomlsCzfybAozQOGYpBrv71r1--rOYOYWsr_N7DWwVp9t7ro=s248-rw",
+        "fileHash": "sha256-30675b9379bdbc14d967fd379a8b7497156d0b114e0b3877ab08321d8d08aec8",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension",
+        "fileSize": 41314,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "rickjoeantony"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie",
+            "Anime"
+        ],
+        "version": 37,
+        "internalName": "XonProvider",
+        "description": "Xon Provider for Anime and Cartoons - Tamil, Hindi, Telugu, English, Japanese",
+        "url": "https://raw.githubusercontent.com/rickjoeantony/CNCVerse-Cloud-Stream-Extension/builds/XonProvider.cs3",
+        "name": "XonProvider"
+    }
+]
