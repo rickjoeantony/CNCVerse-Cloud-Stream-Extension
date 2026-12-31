@@ -1,0 +1,121 @@
+name: Build
+
+concurrency:
+  group: "build"
+  cancel-in-progress: true
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - master
+    paths-ignore:
+      - '*.md'
+      - 'agent.md'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+        with:
+          path: "src"
+
+      - name: Checkout builds
+        uses: actions/checkout@v4
+        with:
+          ref: "builds"
+          path: "builds"
+
+      - name: Clean old builds
+        run: |
+          # NOTE: some plugin names contain spaces ("CNC Verse.cs3"), so every
+          # glob has to be null-delimited. Plain `rm *.cs3` silently breaks on
+          # those files and leaves stale artifacts behind.
+          find "$GITHUB_WORKSPACE/builds" -maxdepth 1 -type f \( -name '*.cs3' -o -name '*.jar' \) -delete
+          # gradle state must never end up on the published branch
+          rm -rf "$GITHUB_WORKSPACE/builds/.gradle" "$GITHUB_WORKSPACE/builds/.kotlin"
+          find "$GITHUB_WORKSPACE/builds" -maxdepth 1 -type d -name build -exec rm -rf {} + 2>/dev/null || true
+
+      - name: Setup JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: 17
+          distribution: temurin
+
+      - name: Setup Android SDK
+        # The hosted runner already ships with a complete Android SDK. The
+        # android-actions/setup-android step is skipped because its bundled
+        # cmdline-tools 16.0 build fails with "Failed to find package 'tools'"
+        # on current runner images. We only export the paths AGP looks for.
+        run: |
+          SDK="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          if [ ! -d "$SDK" ]; then
+            echo "Android SDK not found at $SDK" >&2
+            exit 1
+          fi
+          echo "ANDROID_HOME=$SDK" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=$SDK" >> "$GITHUB_ENV"
+          echo "Using Android SDK at $SDK"
+          ls "$SDK"
+
+      - name: Build Plugins
+        run: |
+          cd "$GITHUB_WORKSPACE/src"
+          chmod +x gradlew
+          ./gradlew make makePluginsJson --no-daemon
+          ./gradlew ensureJarCompatibility --no-daemon || true
+          # Copy the packaged plugins. `find -print0 | xargs -0` is used because
+          # several plugin names contain spaces, which breaks a plain glob.
+          find "$GITHUB_WORKSPACE/src" -mindepth 3 -maxdepth 3 -type f -name '*.cs3' \
+            -exec cp -p {} "$GITHUB_WORKSPACE/builds/" \;
+          find "$GITHUB_WORKSPACE/src" -mindepth 3 -maxdepth 3 -type f -name '*.jar' \
+            -exec cp -p {} "$GITHUB_WORKSPACE/builds/" \; 2>/dev/null || true
+          cp -f "$GITHUB_WORKSPACE/src/build/plugins.json" "$GITHUB_WORKSPACE/builds/plugins.json"
+          cp -f "$GITHUB_WORKSPACE/src/CNC.json" "$GITHUB_WORKSPACE/builds/CNC.json"
+          cp -f "$GITHUB_WORKSPACE/src/cnc.png" "$GITHUB_WORKSPACE/builds/cnc.png"
+          ls -la "$GITHUB_WORKSPACE/builds"
+
+      - name: Verify published artifacts
+        run: |
+          cd "$GITHUB_WORKSPACE/builds"
+          python3 - <<'PY'
+          import hashlib, json, os, sys
+          entries = json.load(open("plugins.json"))
+          if not isinstance(entries, list):
+              sys.exit("plugins.json is not a JSON array")
+          bad = []
+          for e in entries:
+              name = e.get("url", "").rsplit("/", 1)[-1]
+              path = os.path.join(".", name)
+              if not os.path.isfile(path):
+                  bad.append(f"{name}: MISSING")
+                  continue
+              size = os.path.getsize(path)
+              h = "sha256-" + hashlib.sha256(open(path, "rb").read()).hexdigest()
+              if size != e.get("fileSize"):
+                  bad.append(f"{name}: fileSize {e.get('fileSize')} != {size}")
+              if h != e.get("fileHash"):
+                  bad.append(f"{name}: fileHash mismatch")
+          if bad:
+              print("\n".join(bad))
+              sys.exit("plugins.json does not match the built artifacts")
+          print(f"OK: {len(entries)} plugins match plugins.json")
+          PY
+
+      - name: Push builds
+        run: |
+          cd "$GITHUB_WORKSPACE/builds"
+          git config --local user.email "actions@github.com"
+          git config --local user.name "GitHub Actions"
+          git rm -r --cached .gradle .kotlin 2>/dev/null || true
+          git add -A
+          if git diff --cached --quiet; then
+            echo "nothing to publish"
+            exit 0
+          fi
+          git commit -m "Build $GITHUB_SHA"
+          git push --force origin builds
